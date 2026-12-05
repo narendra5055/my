@@ -1,0 +1,6 @@
+{
+  "name": "Vellora",
+  "description": "Luxury custom-labeled bottled water studio and B2B bulk ordering platform for restaurants, cafes, hotels, and event venues in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
